@@ -105,3 +105,12 @@ Ammar, AI Engineer.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+
+## 🖼️ Project Snapshot
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:11998e,100:38ef7d&height=160&section=header&text=Banking%20Transaction%20Monitor&fontSize=36&fontColor=ffffff&animation=fadeIn" alt="Banking Transaction Monitor cover" width="100%"/></p>
+
+<p align="center"><a href="https://github.com/marbdalftah72-spec/banking-transaction-monitor"><img src="https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=banking-transaction-monitor&theme=tokyonight&hide_border=true" alt="Banking Transaction Monitor card"/></a></p>
+
+<p align="center"><a href="https://marbdalftah72-spec.github.io/portfolio/">🌐 Portfolio</a> · <a href="https://github.com/marbdalftah72-spec">GitHub Profile</a></p>
