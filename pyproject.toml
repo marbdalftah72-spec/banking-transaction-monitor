@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "banking-transaction-monitor"
+version = "0.1.0"
+description = "Transaction monitoring: accounts, AML-style rules, alerts and cases, audit log, reporting, API facade and CLI (stdlib only)"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Ammar" }]
+requires-python = ">=3.9"
+dependencies = []
