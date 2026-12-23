@@ -15,7 +15,7 @@ hash-chained audit log, JSON persistence, a REST-like API facade, and a CLI.
 ## Quick start
 
 ```bash
-cd project38-banking-transaction-monitor
+cd banking-transaction-monitor
 python3 -m banking_monitor --db demo.json demo
 python3 -m banking_monitor --db demo.json report
 python3 -m banking_monitor --db demo.json list-alerts
